@@ -1,26 +1,233 @@
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------
+   Web Does It — design tokens
+   ------------------------------------------------------------------ */
 :root {
+  --brand: #006bff;
+  --brand-600: #0057d6;
+  --brand-700: #0046ad;
+  --brand-soft: #e8f1ff;
+  --navy: #071426;
+  --navy-deep: #061225;
+  --navy-200: #8fa3bd;
   --background: #ffffff;
-  --foreground: #171717;
+  --surface: #f5f9ff;
+  --surface-2: #eef5ff;
+  --foreground: #172033;
+  --muted: #667085;
+  --border: #dce7f5;
+  --border-strong: #c3d7f0;
+  --ring: #006bff;
+
+  --radius-card: 20px;
+  --radius-card-lg: 24px;
+
+  color-scheme: light;
 }
 
 @theme inline {
+  --color-brand: var(--brand);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-soft: var(--brand-soft);
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-navy-200: var(--navy-200);
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-hand: var(--font-caveat), ui-rounded, cursive;
+
+  /* 8px spacing scale is Tailwind's default (0.25rem steps); these are the
+     section rhythm tokens from the brief. */
+  --spacing-section: 5rem;
+  --spacing-section-lg: 7.5rem;
+
+  --radius-card: 20px;
+  --radius-card-lg: 24px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ------------------------------------------------------------------
+   Base
+   ------------------------------------------------------------------ */
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Visible, consistent focus for every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Anchor targets clear the sticky header. */
+  :target {
+    scroll-margin-top: 6rem;
+  }
+
+  ::selection {
+    background: var(--brand);
+    color: #fff;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ------------------------------------------------------------------
+   Utilities
+   ------------------------------------------------------------------ */
+@utility text-gradient-brand {
+  background: linear-gradient(100deg, var(--brand) 0%, #4f9bff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+/* Soft radial wash used behind the hero and CTA sections. */
+@utility bg-hero-wash {
+  background-image:
+    radial-gradient(
+      60rem 32rem at 78% 18%,
+      rgba(0, 107, 255, 0.14) 0%,
+      rgba(0, 107, 255, 0) 62%
+    ),
+    radial-gradient(
+      44rem 26rem at 4% 0%,
+      rgba(0, 107, 255, 0.07) 0%,
+      rgba(0, 107, 255, 0) 60%
+    ),
+    linear-gradient(180deg, #ffffff 0%, var(--surface) 100%);
+}
+
+@utility bg-grid-faint {
+  background-image:
+    linear-gradient(to right, rgba(23, 32, 51, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 32, 51, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+@utility bg-dot-faint {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.09) 1px,
+    transparent 1px
+  );
+  background-size: 26px 26px;
+}
+
+/* Thin glass card used on navy sections. */
+@utility glass-dark {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(10px);
+}
+
+@utility shadow-card {
+  box-shadow:
+    0 1px 2px rgba(7, 20, 38, 0.04),
+    0 8px 24px -12px rgba(7, 20, 38, 0.12);
+}
+
+@utility shadow-card-hover {
+  box-shadow:
+    0 1px 2px rgba(7, 20, 38, 0.05),
+    0 20px 44px -18px rgba(0, 107, 255, 0.28);
+}
+
+/* ------------------------------------------------------------------
+   Restrained motion — one reveal, used sparingly
+   ------------------------------------------------------------------ */
+@keyframes wdi-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes wdi-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes wdi-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@utility animate-rise {
+  animation: wdi-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@utility animate-float {
+  animation: wdi-float 6s ease-in-out infinite;
+}
+
+@utility animate-marquee {
+  animation: wdi-marquee 38s linear infinite;
 }
