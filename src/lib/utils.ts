@@ -10,9 +10,15 @@ export function telHref(phone: string) {
   return `tel:${phone.replace(/[^\d+]/g, "")}`;
 }
 
+/**
+ * Canonical origin, no trailing slash. `||` rather than `??` on purpose: an
+ * env var set to an empty string is as good as unset, and letting "" through
+ * blows up `new URL()` at build time.
+ */
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/$/, "") ||
+  "https://webdoesit.com";
+
 export function absoluteUrl(path = "") {
-  const base =
-    process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
-    "https://webdoesit.com";
-  return `${base}${path.startsWith("/") ? path : `/${path}`}`;
+  return `${siteUrl}${path.startsWith("/") ? path : `/${path}`}`;
 }

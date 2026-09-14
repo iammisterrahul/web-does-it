@@ -2,6 +2,8 @@
  * Single source of truth for business details. Everything user-facing —
  * footer, contact page, structured data, metadata — reads from here.
  */
+import { siteUrl } from "@/lib/utils";
+
 export const siteConfig = {
   name: "Web Does It.",
   /** Used where the trailing period would read oddly, e.g. mid-sentence. */
@@ -9,7 +11,7 @@ export const siteConfig = {
   tagline: "Ideas to Websites and Beyond",
   description:
     "Web Does It designs and develops websites, web applications, SaaS products, CRM systems and custom digital solutions for businesses of all sizes.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://webdoesit.com",
+  url: siteUrl,
   email: "hello@webdoesit.com",
   phone: "+91 84696 66988",
   /** Digits only, country code first — used for the wa.me deep link. */
