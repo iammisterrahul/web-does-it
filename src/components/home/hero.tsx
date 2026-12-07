@@ -32,8 +32,7 @@ export function Hero() {
 
             <p className="text-muted mt-6 max-w-[48ch] text-base leading-relaxed sm:text-lg">
               We build fast, mobile-ready websites for clinics, shops,
-              restaurants, service companies and startups in Kerala, the Gulf
-              and beyond — designed so visitors call, WhatsApp or enquire. Need
+              restaurants, service companies and startups — designed so visitors call, WhatsApp or enquire. Need
               something bigger? We build web apps, CRMs and dashboards too.
             </p>
 

@@ -28,19 +28,16 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Website Design & Development, Kerala`,
+    default: `${siteConfig.name} | Website Design & Development`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
   applicationName: siteConfig.legalName,
   keywords: [
-    "website design Kerala",
-    "website designer Thrissur",
-    "website development Kochi",
-    "web design company Kerala",
-    "small business website India",
-    "website design Dubai",
-    "website development UAE",
+    "small business website",
+    "business website design",
+    "website design company",
+    "affordable website design",
     "web development",
     "web application development",
     "website development",
@@ -51,7 +48,6 @@ export const metadata: Metadata = {
     "ERP development",
     "ecommerce development",
     "API integration",
-    "web development Kerala",
     "web development India",
   ],
   authors: [{ name: siteConfig.legalName, url: siteConfig.url }],
@@ -65,13 +61,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹24,999, live in 14 days. Web apps, CRMs and dashboards for growing businesses in Kerala and the Gulf.",
+      "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹24,999, live in 14 days. Web apps, CRMs and dashboards for growing businesses in Kerala and the Gulf.",
+      "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   },
   robots: {
     index: true,

@@ -26,14 +26,7 @@ export function organizationSchema() {
       addressCountry: siteConfig.address.country,
     },
     priceRange: "₹₹",
-    areaServed: [
-      { "@type": "State", name: "Kerala" },
-      { "@type": "Country", name: "India" },
-      { "@type": "Country", name: "United Arab Emirates" },
-      { "@type": "Country", name: "Qatar" },
-      { "@type": "Country", name: "Saudi Arabia" },
-      { "@type": "Place", name: "Worldwide" },
-    ],
+    areaServed: "Worldwide",
     makesOffer: {
       "@type": "Offer",
       name: `${starterPackage.name} package`,

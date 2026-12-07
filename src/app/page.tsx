@@ -17,9 +17,9 @@ import { Cta } from "@/components/home/cta";
 const homepageFaqs = faqs.slice(0, 8);
 
 export const metadata: Metadata = {
-  title: "Web Does It. | Business Websites & Web Development, Kerala",
+  title: "Web Does It. | Business Websites & Web Development",
   description:
-    "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses in Kerala, the Gulf and beyond.",
+    "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   alternates: { canonical: "/" },
 };
 

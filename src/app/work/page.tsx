@@ -10,7 +10,7 @@ import { Cta } from "@/components/home/cta";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Websites and web apps built by Web Does It — service business websites, job platforms, CRMs and more, for clients in Kerala, the Gulf and Europe.",
+    "Websites and web apps built by Web Does It — service business websites, job platforms, CRMs and more.",
   alternates: { canonical: "/work" },
   openGraph: {
     title: "Work | Web Does It.",

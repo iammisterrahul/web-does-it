@@ -10,7 +10,7 @@ export const siteConfig = {
   legalName: "Web Does It",
   tagline: "Ideas to Websites and Beyond",
   description:
-    "Web Does It designs and builds fast, mobile-ready websites and web applications for small and growing businesses in Kerala, the Gulf and beyond.",
+    "Web Does It designs and builds fast, mobile-ready websites and web applications for small and growing businesses.",
   url: siteUrl,
   email: "hello@webdoesit.com",
   phone: "+91 84696 66988",
@@ -76,7 +76,7 @@ export const capabilities = [
   { label: "Next.js · React", detail: "Modern front-end" },
   { label: "TypeScript", detail: "Type-safe end to end" },
   { label: "Node · APIs", detail: "Custom back-ends" },
-  { label: "Kerala · Gulf", detail: "Remote-friendly, worldwide" },
+  { label: "Fixed Prices", detail: "No surprise invoices" },
 ] as const;
 
 /** Technology marquee — every item is a tool actually used in production. */

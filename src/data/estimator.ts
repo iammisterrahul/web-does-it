@@ -38,7 +38,7 @@ export const estimatorFeatures = [
   { id: "booking", label: "Online booking / appointments", price: 12000 },
   { id: "payments", label: "Online payments (Razorpay / Stripe)", price: 10000 },
   { id: "cms", label: "Blog or self-editable content", price: 9000 },
-  { id: "multilingual", label: "Second language (Malayalam / Arabic)", price: 8000 },
+  { id: "multilingual", label: "Multilingual (second language)", price: 8000 },
   { id: "branding", label: "Logo & brand kit", price: 6000 },
   { id: "seo", label: "Local SEO & Google Business setup", price: 5000 },
 ] as const;

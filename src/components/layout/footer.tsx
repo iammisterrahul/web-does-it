@@ -41,9 +41,8 @@ export function Footer() {
               <Logo variant="wordmarkCompact" onDark height={28} />
             </Link>
             <p className="text-navy-200 mt-5 max-w-xs text-sm leading-relaxed">
-              Fast, mobile-ready websites and web apps for growing businesses in
-              Kerala, the Gulf and beyond. Let&rsquo;s build something great
-              together.
+              Fast, mobile-ready websites and web apps for growing businesses.
+              Let&rsquo;s build something great together.
             </p>
             <SocialLinks className="mt-6" />
           </div>
