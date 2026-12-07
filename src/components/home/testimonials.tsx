@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { cn } from "@/lib/utils";
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Quote } from "lucide-react";
 import { testimonials } from "@/data/testimonials";
@@ -37,7 +38,13 @@ export function Testimonials() {
             />
 
             {testimonials.length > 1 ? (
-              <div className="mt-8 flex gap-3">
+              <div
+                className={cn(
+                  "mt-8 flex gap-3",
+                  // Two cards fit side by side on desktop: no need to scroll.
+                  testimonials.length <= 2 && "lg:hidden",
+                )}
+              >
                 <button
                   type="button"
                   onClick={() => scrollBy(-1)}
@@ -65,7 +72,12 @@ export function Testimonials() {
             {testimonials.map((testimonial) => (
               <li
                 key={`${testimonial.name}-${testimonial.company ?? ""}`}
-                className="border-border shadow-card flex w-[85%] shrink-0 snap-start flex-col rounded-[var(--radius-card-lg)] border bg-white p-6 sm:w-[46%] lg:w-[calc((100%-2.5rem)/3)]"
+                className={cn(
+                  "border-border shadow-card flex w-[85%] shrink-0 snap-start flex-col rounded-[var(--radius-card-lg)] border bg-white p-6 sm:w-[46%] lg:p-8",
+                  testimonials.length <= 2
+                    ? "lg:w-[calc((100%-1.25rem)/2)]"
+                    : "lg:w-[calc((100%-2.5rem)/3)]",
+                )}
               >
                 <Quote
                   aria-hidden="true"
@@ -95,7 +107,7 @@ export function Testimonials() {
                     <span className="block truncate text-sm font-bold">
                       {testimonial.name}
                     </span>
-                    <span className="text-muted block truncate text-xs">
+                    <span className="text-muted block text-xs leading-snug">
                       {testimonial.role}
                       {testimonial.company ? `, ${testimonial.company}` : ""}
                     </span>
