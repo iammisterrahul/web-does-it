@@ -19,7 +19,7 @@ const homepageFaqs = faqs.slice(0, 8);
 export const metadata: Metadata = {
   title: "Web Does It. | Business Websites & Web Development",
   description:
-    "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+    "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   alternates: { canonical: "/" },
 };
 

@@ -41,8 +41,8 @@ export const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeU
  */
 export const starterPackage = {
   name: "Business Website",
-  price: "₹24,999",
-  priceNote: "one-time · approx. US$300 / AED 1,100",
+  price: "₹29,999",
+  priceNote: "one-time · approx. US$340 / AED 1,250",
   timeline: "Live in 14 days",
   includes: [
     "Up to 5 pages, designed around your business",

@@ -61,13 +61,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+      "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+      "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
   },
   robots: {
     index: true,
