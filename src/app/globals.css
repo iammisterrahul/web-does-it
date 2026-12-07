@@ -231,3 +231,27 @@
 @utility animate-marquee {
   animation: wdi-marquee 38s linear infinite;
 }
+
+/* Pointer spotlight for cards marked data-spotlight (driven by ScrollProgress). */
+@utility spotlight {
+  position: relative;
+  isolation: isolate;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 300ms ease;
+    background: radial-gradient(
+      320px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      rgba(0, 107, 255, 0.1),
+      transparent 65%
+    );
+    pointer-events: none;
+  }
+  &:hover::before {
+    opacity: 1;
+  }
+}

@@ -4,14 +4,13 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 import { JsonLd } from "@/components/shared/json-ld";
 import { Container } from "@/components/ui/container";
 import { PageHeader } from "@/components/shared/page-header";
-import { ProjectCard } from "@/components/shared/project-card";
-import { Reveal } from "@/components/shared/reveal";
+import { WorkGrid } from "@/components/work/work-grid";
 import { Cta } from "@/components/home/cta";
 
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected projects from Web Does It — business websites, job platforms, CRM applications, Web3 products and interactive platforms.",
+    "Websites and web apps built by Web Does It — service business websites, job platforms, CRMs and more, for clients in Kerala, the Gulf and Europe.",
   alternates: { canonical: "/work" },
   openGraph: {
     title: "Work | Web Does It.",
@@ -46,17 +45,7 @@ export default function WorkPage() {
               and we will walk you through relevant work directly.
             </p>
           ) : (
-            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {projects.map((project, index) => (
-                <Reveal as="li" key={project.slug} delay={(index % 3) * 70}>
-                  <ProjectCard
-                    project={project}
-                    priority={index < 3}
-                    className="h-full"
-                  />
-                </Reveal>
-              ))}
-            </ul>
+            <WorkGrid projects={projects} />
           )}
         </Container>
       </section>

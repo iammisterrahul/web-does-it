@@ -23,8 +23,8 @@ export const projects: Project[] = [
     category: "Website",
     summary:
       "A service business website built around a single goal: make it obvious what is offered and effortless to request it.",
-    image: null,
-    imageAlt: "The Tidy Turtle website shown on a laptop and a phone",
+    image: "/projects/the-tidy-turtle.webp",
+    imageAlt: "The Tidy Turtle cleaning service homepage with a free-quote call to action",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
     featured: true,
     challenge:
@@ -43,8 +43,8 @@ export const projects: Project[] = [
     category: "Web Application",
     summary:
       "A job and placement platform connecting candidates with opportunities, with distinct experiences for each side of the marketplace.",
-    image: null,
-    imageAlt: "EU Placement job platform shown on a laptop and a phone",
+    image: "/projects/eu-placement.webp",
+    imageAlt: "EU Placement homepage offering full-time jobs in Europe",
     stack: ["Next.js", "React", "TypeScript", "Node.js", "Database"],
     featured: true,
     challenge:

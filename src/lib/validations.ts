@@ -12,11 +12,11 @@ export const projectTypes = [
 ] as const;
 
 export const budgetRanges = [
-  { value: "under-25k", label: "Under ₹25,000" },
-  { value: "25k-75k", label: "₹25,000 – ₹75,000" },
-  { value: "75k-2l", label: "₹75,000 – ₹2,00,000" },
-  { value: "2l-5l", label: "₹2,00,000 – ₹5,00,000" },
-  { value: "above-5l", label: "₹5,00,000+" },
+  { value: "under-25k", label: "Under ₹25,000 (~US$300)" },
+  { value: "25k-75k", label: "₹25,000 – ₹75,000 (~US$300–850)" },
+  { value: "75k-2l", label: "₹75,000 – ₹2,00,000 (~US$850–2,300)" },
+  { value: "2l-5l", label: "₹2,00,000 – ₹5,00,000 (~US$2,300–5,700)" },
+  { value: "above-5l", label: "₹5,00,000+ (~US$5,700+)" },
   { value: "not-sure", label: "Not sure yet" },
 ] as const;
 

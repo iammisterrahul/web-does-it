@@ -14,8 +14,9 @@ export function ServiceCard({
 
   return (
     <article
+      data-spotlight=""
       className={cn(
-        "group border-border shadow-card hover:shadow-card-hover relative flex h-full flex-col rounded-[var(--radius-card-lg)] border bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-transparent",
+        "spotlight group border-border shadow-card hover:shadow-card-hover relative flex h-full flex-col rounded-[var(--radius-card-lg)] border bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-transparent",
         className,
       )}
     >

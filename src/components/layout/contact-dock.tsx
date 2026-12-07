@@ -5,12 +5,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowRight, MessageCircle, X } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { siteConfig } from "@/data/site";
+import { siteConfig, whatsappHref } from "@/data/site";
 import { telHref } from "@/lib/utils";
-
-const whatsappHref = `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(
-  "Hi Web Does It — I'd like to discuss a project.",
-)}`;
+import { WhatsAppIcon } from "@/components/shared/brand-icons";
 
 /**
  * Conversion dock: a floating "Let's Talk" launcher on larger screens and a
@@ -107,6 +104,16 @@ export function ContactDock() {
           </ul>
         </div>
 
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Chat with us on WhatsApp"
+          className="grid size-12 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_14px_34px_-12px_rgba(37,211,102,0.9)] transition-transform hover:scale-105"
+        >
+          <WhatsAppIcon className="size-6" />
+        </a>
+
         <button
           type="button"
           onClick={() => setOpen((value) => !value)}
@@ -132,10 +139,10 @@ export function ContactDock() {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="border-border text-foreground grid size-12 shrink-0 place-items-center rounded-full border"
+            className="grid size-12 shrink-0 place-items-center rounded-full bg-[#25D366] text-white"
             aria-label="Message us on WhatsApp"
           >
-            <MessageCircle className="size-5" aria-hidden="true" />
+            <WhatsAppIcon className="size-6" />
           </a>
           <Link
             href="/contact"

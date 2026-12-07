@@ -1,4 +1,4 @@
-import { siteConfig } from "@/data/site";
+import { siteConfig, starterPackage } from "@/data/site";
 import { absoluteUrl } from "@/lib/utils";
 import type { Faq, Project, Service } from "@/types";
 
@@ -25,8 +25,27 @@ export function organizationSchema() {
       addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
-    areaServed: "Worldwide",
+    priceRange: "₹₹",
+    areaServed: [
+      { "@type": "State", name: "Kerala" },
+      { "@type": "Country", name: "India" },
+      { "@type": "Country", name: "United Arab Emirates" },
+      { "@type": "Country", name: "Qatar" },
+      { "@type": "Country", name: "Saudi Arabia" },
+      { "@type": "Place", name: "Worldwide" },
+    ],
+    makesOffer: {
+      "@type": "Offer",
+      name: `${starterPackage.name} package`,
+      description: starterPackage.includes.join("; "),
+      price: starterPackage.price.replace(/[^\d]/g, ""),
+      priceCurrency: "INR",
+      url: absoluteUrl("/#packages"),
+      itemOffered: { "@type": "Service", name: "Business website design and development" },
+    },
     knowsAbout: [
+      "Website design",
+      "Small business websites",
       "Web development",
       "Web application development",
       "SaaS development",

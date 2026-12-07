@@ -5,6 +5,8 @@ import { JsonLd } from "@/components/shared/json-ld";
 import { Hero } from "@/components/home/hero";
 import { ServiceStrip } from "@/components/home/service-strip";
 import { Services } from "@/components/home/services";
+import { StarterOffer } from "@/components/home/starter-offer";
+import { Estimator } from "@/components/home/estimator";
 import { WhyUs } from "@/components/home/why-us";
 import { Portfolio } from "@/components/home/portfolio";
 import { Process } from "@/components/home/process";
@@ -15,9 +17,9 @@ import { Cta } from "@/components/home/cta";
 const homepageFaqs = faqs.slice(0, 8);
 
 export const metadata: Metadata = {
-  title: "Web Does It. | Web Development & Digital Solutions",
+  title: "Web Does It. | Business Websites & Web Development, Kerala",
   description:
-    "We design and develop websites, web applications, SaaS products, CRM systems and custom digital solutions for businesses of all sizes — from startups to enterprises.",
+    "Fast, mobile-ready business websites from ₹24,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses in Kerala, the Gulf and beyond.",
   alternates: { canonical: "/" },
 };
 
@@ -27,9 +29,11 @@ export default function HomePage() {
       <JsonLd data={faqSchema(homepageFaqs)} />
       <Hero />
       <ServiceStrip />
+      <StarterOffer />
       <Services />
       <WhyUs />
       <Portfolio />
+      <Estimator />
       <Process />
       <Testimonials />
       <Faq items={homepageFaqs} />

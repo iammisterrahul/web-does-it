@@ -26,7 +26,7 @@ export function ProjectThumb({
         fill
         sizes={sizes}
         priority={priority}
-        className={cn("object-cover", className)}
+        className={cn("object-cover object-left-top", className)}
       />
     );
   }
