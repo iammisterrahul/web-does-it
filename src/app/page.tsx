@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { faqs } from "@/data/faqs";
+import { pricedDescription } from "@/data/site";
 import { faqSchema } from "@/lib/structured-data";
 import { JsonLd } from "@/components/shared/json-ld";
 import { Hero } from "@/components/home/hero";
@@ -19,7 +20,7 @@ const homepageFaqs = faqs.slice(0, 8);
 export const metadata: Metadata = {
   title: "Web Does It. | Business Websites & Web Development",
   description:
-    "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+    pricedDescription,
   alternates: { canonical: "/" },
 };
 

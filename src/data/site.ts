@@ -54,6 +54,9 @@ export const starterPackage = {
   ],
 } as const;
 
+/** Search/social description that quotes the package price, so it never drifts. */
+export const pricedDescription = `Fast, mobile-ready business websites from ${starterPackage.price}, ${starterPackage.timeline.toLowerCase()} — plus web apps, CRMs and dashboards for growing businesses.`;
+
 export const navLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },

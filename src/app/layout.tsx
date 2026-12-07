@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Caveat, Plus_Jakarta_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { siteConfig } from "@/data/site";
+import { pricedDescription, siteConfig } from "@/data/site";
 import { organizationSchema, websiteSchema } from "@/lib/structured-data";
 import { JsonLd } from "@/components/shared/json-ld";
 import { Navbar } from "@/components/layout/navbar";
@@ -61,13 +61,13 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+      pricedDescription,
   },
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | ${siteConfig.tagline}`,
     description:
-      "Fast, mobile-ready business websites from ₹29,999, live in 14 days — plus web apps, CRMs and dashboards for growing businesses.",
+      pricedDescription,
   },
   robots: {
     index: true,
