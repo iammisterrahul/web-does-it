@@ -16,9 +16,8 @@ export const siteConfig = {
   phone: "+91 84696 66988",
   /** Digits only, country code first — used for the wa.me deep link. */
   whatsapp: "918469666988",
+  /** Country only — used for legal pages. No street, city or state is published. */
   address: {
-    locality: "Thrissur",
-    region: "Kerala",
     country: "IN",
     countryName: "India",
   },

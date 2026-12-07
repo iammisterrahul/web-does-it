@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
 import { navLinks, siteConfig } from "@/data/site";
 import { services } from "@/data/services";
 import { telHref } from "@/lib/utils";
@@ -108,16 +108,6 @@ export function Footer() {
                   />
                   {siteConfig.phone}
                 </a>
-              </li>
-              <li className="text-navy-200 flex items-start gap-3 text-sm">
-                <MapPin
-                  aria-hidden="true"
-                  className="text-brand mt-0.5 size-4 shrink-0"
-                />
-                <span>
-                  {siteConfig.address.locality}, {siteConfig.address.region},{" "}
-                  {siteConfig.address.countryName}
-                </span>
               </li>
             </ul>
 

@@ -41,7 +41,6 @@ export default function PrivacyPage() {
             <p>
               {siteConfig.legalName} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) operates{" "}
               <a href={siteConfig.url}>{siteConfig.url}</a>. We are based in{" "}
-              {siteConfig.address.locality}, {siteConfig.address.region},{" "}
               {siteConfig.address.countryName}. For anything in this policy, or
               to exercise any of the rights below, contact{" "}
               <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.

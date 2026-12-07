@@ -21,8 +21,6 @@ export function organizationSchema() {
     telephone: siteConfig.phone,
     address: {
       "@type": "PostalAddress",
-      addressLocality: siteConfig.address.locality,
-      addressRegion: siteConfig.address.region,
       addressCountry: siteConfig.address.country,
     },
     priceRange: "₹₹",

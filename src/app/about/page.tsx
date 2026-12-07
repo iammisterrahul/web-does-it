@@ -87,13 +87,11 @@ export default function AboutPage() {
                 </ul>
 
                 <h2 className="mt-8 text-sm font-bold tracking-[0.18em] uppercase">
-                  Where we are
+                  How we work
                 </h2>
                 <p className="text-muted mt-3 text-[0.9375rem] leading-relaxed">
-                  Based in {siteConfig.address.locality},{" "}
-                  {siteConfig.address.region}, working with clients worldwide.
-                  Most projects run remotely, with regular calls in your time
-                  zone.
+                  Remote-first, working with clients worldwide. Projects run
+                  online, with regular calls in your time zone.
                 </p>
 
                 <h2 className="mt-8 text-sm font-bold tracking-[0.18em] uppercase">

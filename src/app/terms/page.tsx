@@ -137,7 +137,7 @@ export default function TermsPage() {
             <h2>Governing law</h2>
             <p>
               These terms are governed by the laws of India, and the courts of{" "}
-              {siteConfig.address.region} have exclusive jurisdiction, unless
+              {siteConfig.address.countryName} have exclusive jurisdiction, unless
               your project agreement says otherwise.
             </p>
 

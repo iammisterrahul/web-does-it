@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, Globe, Mail, MessageCircle, Phone } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { services } from "@/data/services";
 import { faqs } from "@/data/faqs";
@@ -109,16 +109,14 @@ export default async function ContactPage({
 
               <dl className="border-border mt-8 space-y-5 border-t pt-8">
                 <div className="flex items-start gap-3">
-                  <MapPin
+                  <Globe
                     aria-hidden="true"
                     className="text-brand mt-0.5 size-5 shrink-0"
                   />
                   <div>
-                    <dt className="text-sm font-bold">Where we are</dt>
+                    <dt className="text-sm font-bold">How we work</dt>
                     <dd className="text-muted mt-1 text-sm leading-relaxed">
-                      {siteConfig.address.locality}, {siteConfig.address.region},{" "}
-                      {siteConfig.address.countryName} — working with clients
-                      worldwide.
+                      Remote-first — working with clients worldwide.
                     </dd>
                   </div>
                 </div>
