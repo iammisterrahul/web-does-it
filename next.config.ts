@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/(projects|brand|hero|icons|images|decorations|testimonials)/:file*",
+        source: "/(projects|brand|hero|icons|images|decorations|testimonials|email)/:file*",
         headers: [
           { key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" },
         ],
